@@ -17,8 +17,8 @@ open source. This is text files, no code.
 
 1. You send fifteen words (below). Ten minutes.
 2. I reply, usually within a few days.
-3. You fill in the file, in a free program called Poedit. It shows you one English line
-   at a time with a box to type yours.
+3. You fetch the file and fill it in, in a free program called Poedit. It gives you every
+   English line with an empty box beside it.
 4. You send it back.
 5. I look at what has come in **at least once a month**, and I am aiming to put out a new
    version of the app every month.
@@ -76,15 +76,42 @@ Say at the same time whether you would speak to the knitter formally or informal
 Spanish and Italian use the informal, because Yantyan should sound like a knitting friend
 rather than a shop.
 
-## Step two: the file
+## Step two: get the file onto your computer
+
+**Easiest: email support@yantyan.com and I will send it to you as an attachment.** Then
+go straight to step three.
+
+**Or fetch it from this page yourself.**
+
+1. At the top of this page there is a list of files. Click on **`yantyan.pot`**.
+2. GitHub shows you what is inside it, which is a wall of text. That is what it should
+   look like.
+3. Just above that text, on the right, is a row of small buttons. The one you want is an
+   arrow pointing down into a tray. Hover over it and it says **"Download raw file"**.
+   Click it.
+4. It saves into your Downloads folder, called `yantyan.pot`.
+
+If your browser shows the file as a page of text instead of saving it, do not fight it.
+Email me and I will send it over.
+
+## Step three: fill it in
 
 1. Install [Poedit](https://poedit.net). The free version is all you need.
-2. Download `yantyan.pot` from this page. Click the file name, then the download button.
-3. Open it in Poedit, choose "Create new translation", and pick your language.
-4. Work down the list. The grey note above each line says which screen it is on.
-5. Save. Poedit names it something like `it.po`.
+2. Open Poedit. On its first screen, choose **"Create new translation"**. Not "Open" and
+   not "Edit a translation": the file you have is a blank template, so you are creating a
+   new one from it.
+3. It asks you to pick a file. Choose the `yantyan.pot` you just saved, probably in
+   Downloads.
+4. It then asks which language. Pick yours.
+5. You get a list of every English line with an empty box beside it. Work down it. The
+   grey note above each line tells you which screen it appears on.
+6. Save when you want to stop. Poedit names the file something like `it.po`, and you can
+   come back to it as often as you like.
 
-## Step three: send it back
+Wording on Poedit's buttons shifts a little between versions. If your screen does not
+match this, email me and say what you can see.
+
+## Step four: send it back
 
 **Email it to support@yantyan.com.** That is the whole of it.
 
