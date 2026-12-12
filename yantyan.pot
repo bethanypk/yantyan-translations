@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Yantyan\n"
-"POT-Creation-Date: 2026-12-12 19:02+0000\n"
+"POT-Creation-Date: 2026-12-12 20:40+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -1181,11 +1181,6 @@ msgid "PDF"
 msgstr ""
 
 #. Where: Pattern viewer
-msgctxt "pattern_guideline_stays_line"
-msgid "Put the guideline on your row and it stays there as you count."
-msgstr ""
-
-#. Where: Pattern viewer
 msgctxt "pattern_choose_a_page"
 msgid "Choose a page"
 msgstr ""
@@ -2256,6 +2251,11 @@ msgstr[1] ""
 #, c-format
 msgctxt "library_file_detail"
 msgid "%1$s · %2$s"
+msgstr ""
+
+#. Where: Ravelry library
+msgctxt "library_open_button"
+msgid "Open"
 msgstr ""
 
 #. Where: Ravelry library
