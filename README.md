@@ -1,7 +1,8 @@
 # Yantyan, in your language
 
-[Yantyan](https://yantyan.com) is a knitting companion for Android: a row counter with
-your pattern on the screen beside it, so you are not holding your place in your head.
+[Yantyan](https://yantyan.com) is a pattern viewer for knitters that knows where you
+are: an Android app that keeps your place on the pattern, so you can get on with the
+making.
 
 I am Beth, and I am an independent app creator and maintainer. Yantyan is currently in
 British English and Spanish. **If it is not in the language you knit in, this is where
