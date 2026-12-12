@@ -25,7 +25,8 @@ open source. This is text files, no code.
    version of Yantyan every month.
 4. Somebody who knits in your language reads it on a real phone first, because a line can
    be correct and still read oddly under a button. That might well be you.
-5. Your language goes live, **and you get the credit in Yantyan's own list of changes.**
+5. Your language goes live, **and I thank you by name in Yantyan's own list of changes**,
+   which anybody can read inside the app.
 
 Do as much or as little of it as you like, in your own time. There is nothing to apply
 for and nobody to ask first.
@@ -187,9 +188,9 @@ request.
 
 ## The small print
 
-**Being named is yours to choose.** You get the credit when your language goes live, so
-say how you would like your name written. Saying you would rather not be named is
-equally fine, and happens often.
+**Being named is yours to choose.** When your language goes live I say thank you by name
+in Yantyan's list of changes, so tell me how you would like your name written. Preferring
+not to be named is just as welcome: say so and I will leave it out.
 
 By sending words you are happy for them to be used in Yantyan, which is free today and
 will have a paid option for syncing between devices at some point.
