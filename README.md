@@ -1,12 +1,12 @@
 # Yantyan, in your language
 
 [Yantyan](https://play.google.com/store/apps/details?id=app.yantyan&utm_source=translations_repo)
-is a pattern viewer for knitters that knows where you are: an Android app that keeps
-your place on the pattern, so you can get on with the making.
+is a knitting app that keeps your place on the pattern, among other things, so you can
+get on with the best bit (the making).
 
 I am Beth, and I am an independent app creator and maintainer. Yantyan is currently in
-British English and Spanish. **If it is not in the language you knit in, this is where
-you can change that.**
+British English and Castilian Spanish. **If it is not in the language you knit in, this
+is where you can change that.**
 
 Not as a favour to anybody. You would be doing it so you can use Yantyan in your own
 language, and everybody else who knits in that language gets it too. If English works
@@ -18,27 +18,35 @@ open source. This is text files, no code.
 
 ## How it works
 
-1. You fetch the file and fill it in, in a free program called Poedit. It gives you every
+1. You fetch the file and fill it in, in a free program called Poedit. It gives you
+every
    English line with an empty box beside it.
 2. You send it back, by email or through GitHub, whichever suits you.
-3. I look at what has come in **at least once a month**, and I am aiming to put out a new
-   version of Yantyan every month.
-4. Somebody who knits in your language reads it on a real phone first, because a line can
+3. I look at what has come in **at least once a month**, and I am aiming to put out a
+new
+   version of Yantyan every month, with new things in it and anything that needs putting
+   right.
+4. Somebody who knits in your language reads it on a real phone first, because a line
+can
    be correct and still read oddly under a button. That might well be you.
-5. Your language goes live, **and I thank you by name in Yantyan's own list of changes**,
-   which anybody can read inside the app.
+5. Your language goes live, **and I thank you by name in Yantyan's own list of
+   changes, under "What's new" in the app**, which anybody can read.
 
 Do as much or as little of it as you like, in your own time. There is nothing to apply
-for and nobody to ask first.
+for and nobody to ask first. I cannot put a language live until every line is done, so
+your thank you comes when it goes live, whoever finishes it off.
 
 **Any question at all, at any point, email support@yantyan.com.** Including "is anybody
 already doing my language", which is worth knowing before you start.
 
-You do not need a GitHub account for any of this. Email works for the whole of it.
+You do not need a GitHub account for any of this. Email works for the whole of it. I
+will try to list the languages already being worked on as an issue here, as soon as I
+can, so you can see what is under way.
 
 **One thing about me.** I write in British English. I will answer in your language where
 I can, but I will be using a translator to do it, so if something comes out slightly
-odd, or blunter than I meant it, that is me and not you. Tell me and I will have another
+odd, or blunter than I meant it, that is me and the translator, not you. Tell me and I
+will have another
 go.
 
 ## Fifteen words, if you would like a look first
@@ -94,7 +102,7 @@ knitting friend rather than a shop.
 **Easiest: email support@yantyan.com and I will send it to you as an attachment.** Then
 go straight to step two.
 
-**The other way is to fetch it from this page yourself.**
+**The quickest way is to fetch it from this page yourself.**
 
 1. At the top of this page there is a list of files. Click on **`yantyan.pot`**.
 2. GitHub shows you what is inside it, which is a wall of text. That is what it should
@@ -114,7 +122,8 @@ Email me and I will send it over.
    support@yantyan.com and I will send the lines in a form you can fill in there
    instead.** Poedit is the easy way, not the only way.
 2. Open Poedit. On its first screen, choose **"Create new translation"**. Not "Open" and
-   not "Edit a translation": the file you have is a blank template, so you are creating a
+   not "Edit a translation": the file you have is a blank template, so you are creating
+   a
    new one from it.
 3. It asks you to pick a file. Choose the `yantyan.pot` you just saved, probably in
    Downloads.
@@ -160,7 +169,7 @@ own affair and none of mine. This is the knitter, and anybody the knitter is tal
 "Tell another knitter" should be "send it to somebody", not "send it to a female
 friend", which quietly leaves out half the people reading it. Same for anything
 describing the knitter: never the feminine form, never the masculine one. Longer and
-neutral beats shorter and assuming.
+neutral beats shorter and assuming. Yantyan welcomes everyone.
 
 **2. Anything like `%1$s` or `%1$d` is code.** A number or a name gets dropped in there
 when the app runs. Move it about the sentence as your word order needs. Never remove
@@ -172,7 +181,9 @@ finds its own notes by that ending. The rest of the line is yours.
 **4. No dashes of the long kind.** Commas, colons and full stops.
 
 Keep "Yantyan" itself as it is, along with project names, pattern names, and the Ravelry
-status words in quotation marks.
+status words in quotation marks. If you knit in a language that reads right to left, or
+in a different alphabet, and Yantyan is awkward to work with because of it, tell me by
+email: I would be very interested to hear your thoughts.
 
 Where a line is an example inside an empty box, such as "Sleeve", **make up your own**
 rather than translating it. It only works if it reads like something you would type.
@@ -189,11 +200,12 @@ request.
 ## The small print
 
 **Being named is yours to choose.** When your language goes live I say thank you by name
-in Yantyan's list of changes, so tell me how you would like your name written. Preferring
+in Yantyan's list of changes, so tell me how you would like your name written.
+Preferring
 not to be named is just as welcome: say so and I will leave it out.
 
 By sending words you are happy for them to be used in Yantyan, which is free today and
-will have a paid option for syncing between devices at some point.
+may have a paid option later on.
 
 **For anyone technical:** a `.po` is plain text, so work in your own editor if you
 prefer, and `msgfmt --check-format -o /dev/null it.po` is the check that gets run at
