@@ -153,6 +153,11 @@ A language appears in the app once it is complete, so it might be you who finish
 it might be somebody else. Nothing you do is wasted, and nothing is sitting on your
 shoulders.
 
+**If I add new lines to Yantyan while you are working, you keep everything you have
+done.** The app changes, so this will happen. I will tell you. Open your file in Poedit
+and choose "Update from POT file": the new lines turn up empty, and your own work stays
+exactly as it was.
+
 **If a line leaves you unsure, leave it empty, or mark it "needs work" in Poedit.** That
 comes back to me as not done, which is exactly what I want to see. A guess that looks
 finished is the only kind I cannot spot later.
