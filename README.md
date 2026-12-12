@@ -3,31 +3,34 @@
 [Yantyan](https://yantyan.com) is a knitting companion for Android: a row counter with
 your pattern on the screen beside it, so you are not holding your place in your head.
 
-I am Beth, and I make it on my own. It is in British English and Spanish. **If it is not
-in the language you knit in, this is where you change that.**
+I am Beth, and I am an independent app creator and maintainer. Yantyan is currently in
+British English and Spanish. **If it is not in the language you knit in, this is where
+you can change that.**
 
-Not as a favour to anybody. You would be doing it so you can use the app in your own
-language, and everybody else who knits in that language gets it too. If you are never
-going to use Yantyan, there is nothing here worth your evening.
+Not as a favour to anybody. You would be doing it so you can use Yantyan in your own
+language, and everybody else who knits in that language gets it too. And if English works fine
+for you and you would simply like other knitters to have their own language too, that is
+very welcome as well.
 
-`yantyan.pot` is every line a knitter reads, in British English. The app itself is not
+`yantyan.pot` is every line a knitter reads, in British English. Yantyan itself is not
 open source. This is text files, no code.
 
 ## How it works
 
-1. You send fifteen words (below). Ten minutes.
-2. I reply, usually within a few days.
-3. You fetch the file and fill it in, in a free program called Poedit. It gives you every
+1. You fetch the file and fill it in, in a free program called Poedit. It gives you every
    English line with an empty box beside it.
-4. You send it back.
-5. I look at what has come in **at least once a month**, and I am aiming to put out a new
-   version of the app every month.
-6. Somebody who knits in your language reads it on a real phone first, because a line can
-   be correct and still read oddly under a button. That might be you.
-7. It goes live, **and you get the credit in the app's own list of changes.**
+2. You send it back, by email or through GitHub, whichever suits you.
+3. I look at what has come in **at least once a month**, and I am aiming to put out a new
+   version of Yantyan every month.
+4. Somebody who knits in your language reads it on a real phone first, because a line can
+   be correct and still read oddly under a button. That might well be you.
+5. Your language goes live, **and you get the credit in Yantyan's own list of changes.**
+
+Do as much or as little of it as you like, in your own time. There is nothing to apply
+for and nobody to ask first.
 
 **Any question at all, at any point, email support@yantyan.com.** Including "is anybody
-already doing my language", which is worth asking before you start.
+already doing my language", which is worth knowing before you start.
 
 You do not need a GitHub account for any of this. Email works for the whole of it.
 
@@ -35,15 +38,11 @@ You do not need a GitHub account for any of this. Email works for the whole of i
 I can, but I will be using a translator to do it, so if something comes out slightly odd,
 or blunter than I meant it, that is me and not you. Tell me and I will have another go.
 
-## Step one: fifteen words
+## Fifteen words, if you would like a look first
 
-Fill this in and email it to support@yantyan.com. Or, if you use GitHub, open an issue
-here instead ("Issues" at the top, then "New issue").
-
-These fifteen are not a test. They are what you will be reading on nearly every screen,
-so they are worth getting right for your own sake before they are typed three hundred
-times. Yantyan went out in Spanish using the word for a round where it meant a row. It
-was on every screen, and ninety-three lines had to be put right afterwards.
+Nothing to send, and nothing to pass. These are the words you would be reading on nearly
+every screen, so they are the ones worth a moment's thought, and they give you a fair
+idea of what the other five hundred are like.
 
 | English | Your language |
 |---|---|
@@ -72,14 +71,25 @@ Two of those catch people out.
   word, because that is what it sounds like, and it is the wrong meaning rather than just
   the wrong wording.
 
-Say at the same time whether you would speak to the knitter formally or informally.
-Spanish and Italian use the informal, because Yantyan should sound like a knitting friend
-rather than a shop.
+They are singled out because craft words are the ones a general dictionary will cheerfully
+get wrong. **Row** is the clearest case: many languages have one word for a row worked
+flat and another for a round, and a dictionary will often hand you the wrong one of the
+two without saying so. A knitting glossary is worth more than a dictionary here, and your
+own hands are worth more than either.
 
-## Step two: get the file onto your computer
+**If you would like to settle them with me before you start, email them to
+support@yantyan.com and I will come back to you.** If you would rather translate the
+whole lot and let me look at it afterwards, do that instead. I read every line that
+comes in either way, so neither route costs you anything.
+
+One other thing worth deciding early: whether you would speak to the knitter formally or
+informally. Spanish and Italian use the informal, because Yantyan should sound like a
+knitting friend rather than a shop.
+
+## Step one: get the file onto your computer
 
 **Easiest: email support@yantyan.com and I will send it to you as an attachment.** Then
-go straight to step three.
+go straight to step two.
 
 **Or fetch it from this page yourself.**
 
@@ -94,9 +104,12 @@ go straight to step three.
 If your browser shows the file as a page of text instead of saving it, do not fight it.
 Email me and I will send it over.
 
-## Step three: fill it in
+## Step two: fill it in
 
-1. Install [Poedit](https://poedit.net). The free version is all you need.
+1. Install [Poedit](https://poedit.net). The free version is all you need. It runs on
+   Windows, Mac and Linux. **If you only have a phone or a tablet, email
+   support@yantyan.com and I will send the lines in a form you can fill in there
+   instead.** Poedit is the easy way, not the only way.
 2. Open Poedit. On its first screen, choose **"Create new translation"**. Not "Open" and
    not "Edit a translation": the file you have is a blank template, so you are creating a
    new one from it.
@@ -111,11 +124,11 @@ Email me and I will send it over.
 Wording on Poedit's buttons shifts a little between versions. If your screen does not
 match this, email me and say what you can see.
 
-## Step four: send it back
+## Step three: send it back
 
 **Email it to support@yantyan.com.** That is the whole of it.
 
-**Or, if you are a GitHub person**, open an issue here and drag the file in, or fork this
+**Or, if you already use GitHub**, open an issue here and drag the file in, or fork this
 repository and open a pull request. If GitHub refuses the file, add `.txt` to the end of
 its name.
 
@@ -133,14 +146,14 @@ it might be somebody else. Nothing you do is wasted, and nothing is sitting on y
 shoulders.
 
 **If a line leaves you unsure, leave it empty, or mark it "needs work" in Poedit.** That
-comes back as not done, which is right. A guess that looks finished is the only unhelpful
-kind.
+comes back to me as not done, which is exactly what I want to see. A guess that looks
+finished is the only kind I cannot spot later.
 
 ## Four rules
 
 **1. Where a word means a person, pick the wording that does not choose a gender, even
-where it comes out longer.** Not the grammar on objects, which is your language and
-nobody else's business. This is the knitter, and anybody the knitter is talking to. "Tell
+where it comes out longer.** Not the grammar your language puts on objects, which is
+its own affair and none of mine. This is the knitter, and anybody the knitter is talking to. "Tell
 another knitter" should be "send it to somebody", not "send it to a female friend", which
 quietly leaves out half the people reading it. Same for anything describing the knitter:
 never the feminine form, never the masculine one. Longer and neutral beats shorter and
@@ -155,21 +168,22 @@ finds its own notes by that ending. The rest of the line is yours.
 
 **4. No dashes of the long kind.** Commas, colons and full stops.
 
-Leave "Yantyan" itself alone, along with project names, pattern names, and the Ravelry
+Keep "Yantyan" itself as it is, along with project names, pattern names, and the Ravelry
 status words in quotation marks.
 
 Where a line is an example inside an empty box, such as "Sleeve", **make up your own**
 rather than translating it. It only works if it reads like something you would really
 type. Please do not name a real pattern or a real designer.
 
-## English is not open to contribution
+## The English is the one part that stays put
 
-British English is what every other language is written from, and the wording is the
-product rather than a detail of it, so it stays in my hands. If an English line reads
+British English is what every other language is written from, and in an app like this one
+the wording is the product rather than a detail of it, so the English is settled here
+rather than by pull request. If an English line reads
 oddly to you, that is genuinely worth knowing: email me or open an issue and say so,
 rather than a pull request.
 
-## The small print, such as it is
+## The small print
 
 **Being named is yours to choose.** You get the credit when your language goes live, so
 say how you would like your name written. Or say you would rather not be named, which is
