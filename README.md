@@ -19,18 +19,15 @@ open source. This is text files, no code.
 ## How it works
 
 1. You fetch the file and fill it in, in a free program called Poedit. It gives you
-every
-   English line with an empty box beside it.
+   every English line with an empty box beside it.
 2. You send it back, by email or through GitHub, whichever suits you.
 3. I look at what has come in **at least once a month**, and I am aiming to put out a
-new
-   version of Yantyan every month, with new things in it and anything that needs putting
-   right.
+   new version of Yantyan every month, with new things in it and anything that needs
+   putting right.
 4. Somebody who knits in your language reads it on a real phone first, because a line
-can
-   be correct and still read oddly under a button. That might well be you.
-5. Your language goes live, **and I thank you by name in Yantyan's own list of
-   changes, under "What's new" in the app**, which anybody can read.
+   can be correct and still read oddly under a button. That might well be you.
+5. Your language goes live, **and I thank you by name in Yantyan's own list of changes,
+   under "What's new" in the app**, which anybody can read.
 
 Do as much or as little of it as you like, in your own time. There is nothing to apply
 for and nobody to ask first. I cannot put a language live until every line is done, so
@@ -79,8 +76,8 @@ Two of those catch people out.
   languages have two different words. Yantyan nearly always means the first.
 - **Guideline** is the line Yantyan draws across the row you are on, on your pattern
   page. **It is not a stitch marker.** Anybody who knits reaches for the stitch marker
-  word, because that is what it sounds like, and it is the wrong meaning rather than
-  the wrong wording.
+  word, because that is what it sounds like, and it is the wrong meaning rather than the
+  wrong wording.
 
 They are singled out because craft words are the ones a general dictionary will
 cheerfully get wrong. **Row** is the clearest case: many languages have one word for a
@@ -123,8 +120,7 @@ Email me and I will send it over.
    instead.** Poedit is the easy way, not the only way.
 2. Open Poedit. On its first screen, choose **"Create new translation"**. Not "Open" and
    not "Edit a translation": the file you have is a blank template, so you are creating
-   a
-   new one from it.
+   a new one from it.
 3. It asks you to pick a file. Choose the `yantyan.pot` you just saved, probably in
    Downloads.
 4. It then asks which language. Pick yours.
