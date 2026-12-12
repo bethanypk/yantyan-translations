@@ -1,6 +1,6 @@
 # Yantyan, in your language
 
-[Yantyan](https://yantyan.com) is a pattern viewer for knitters that knows where you
+[Yantyan](https://play.google.com/store/apps/details?id=app.yantyan) is a pattern viewer for knitters that knows where you
 are: an Android app that keeps your place on the pattern, so you can get on with the
 making.
 
