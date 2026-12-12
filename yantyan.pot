@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Yantyan\n"
-"POT-Creation-Date: 2026-12-12 17:31+0000\n"
+"POT-Creation-Date: 2026-12-12 19:02+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -691,20 +691,37 @@ msgstr ""
 
 #. Where: Pattern viewer
 #. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
-msgctxt "pattern_marker_lies_across"
-msgid "Guideline lies across the page"
-msgstr ""
-
-#. Where: Pattern viewer
-#. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
-msgctxt "pattern_marker_runs_down"
-msgid "Guideline runs down the page"
-msgstr ""
-
-#. Where: Pattern viewer
-#. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
 msgctxt "pattern_no_marker_page"
 msgid "No guideline"
+msgstr ""
+
+#. Where: Pattern viewer
+#. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
+msgctxt "pattern_marker_across_knitted_below"
+msgid "Guideline lies across the page, knitted below it"
+msgstr ""
+
+#. Where: Pattern viewer
+#. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
+msgctxt "pattern_marker_across_knitted_above"
+msgid "Guideline lies across the page, knitted above it"
+msgstr ""
+
+#. Where: Pattern viewer
+#. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
+msgctxt "pattern_marker_down_knitted_right"
+msgid "Guideline runs down the page, knitted to the right"
+msgstr ""
+
+#. Where: Pattern viewer
+#. The name of this line still says "marker", which is only history. The word is "guideline": the line drawn across your row on the pattern page. It is never a stitch marker.
+msgctxt "pattern_marker_down_knitted_left"
+msgid "Guideline runs down the page, knitted to the left"
+msgstr ""
+
+#. Where: Pattern viewer
+msgctxt "guides_change_knitted_side"
+msgid "Change which side you have knitted"
 msgstr ""
 
 #. Where: Pattern viewer
