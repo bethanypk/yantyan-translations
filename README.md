@@ -8,9 +8,9 @@ British English and Spanish. **If it is not in the language you knit in, this is
 you can change that.**
 
 Not as a favour to anybody. You would be doing it so you can use Yantyan in your own
-language, and everybody else who knits in that language gets it too. And if English works fine
-for you and you would simply like other knitters to have their own language too, that is
-very welcome as well.
+language, and everybody else who knits in that language gets it too. If English works
+fine for you and you would like other knitters to have their own language anyway, that
+is very welcome too.
 
 `yantyan.pot` is every line a knitter reads, in British English. Yantyan itself is not
 open source. This is text files, no code.
@@ -35,8 +35,9 @@ already doing my language", which is worth knowing before you start.
 You do not need a GitHub account for any of this. Email works for the whole of it.
 
 **One thing about me.** I write in British English. I will answer in your language where
-I can, but I will be using a translator to do it, so if something comes out slightly odd,
-or blunter than I meant it, that is me and not you. Tell me and I will have another go.
+I can, but I will be using a translator to do it, so if something comes out slightly
+odd, or blunter than I meant it, that is me and not you. Tell me and I will have another
+go.
 
 ## Fifteen words, if you would like a look first
 
@@ -68,14 +69,14 @@ Two of those catch people out.
   languages have two different words. Yantyan nearly always means the first.
 - **Guideline** is the line Yantyan draws across the row you are on, on your pattern
   page. **It is not a stitch marker.** Anybody who knits reaches for the stitch marker
-  word, because that is what it sounds like, and it is the wrong meaning rather than just
+  word, because that is what it sounds like, and it is the wrong meaning rather than
   the wrong wording.
 
-They are singled out because craft words are the ones a general dictionary will cheerfully
-get wrong. **Row** is the clearest case: many languages have one word for a row worked
-flat and another for a round, and a dictionary will often hand you the wrong one of the
-two without saying so. A knitting glossary is worth more than a dictionary here, and your
-own hands are worth more than either.
+They are singled out because craft words are the ones a general dictionary will
+cheerfully get wrong. **Row** is the clearest case: many languages have one word for a
+row worked flat and another for a round, and a dictionary will often hand you the wrong
+one of the two without saying so. A knitting glossary is worth more than a dictionary
+here, and your own hands are worth more than either.
 
 **If you would like to settle them with me before you start, email them to
 support@yantyan.com and I will come back to you.** If you would rather translate the
@@ -91,7 +92,7 @@ knitting friend rather than a shop.
 **Easiest: email support@yantyan.com and I will send it to you as an attachment.** Then
 go straight to step two.
 
-**Or fetch it from this page yourself.**
+**The other way is to fetch it from this page yourself.**
 
 1. At the top of this page there is a list of files. Click on **`yantyan.pot`**.
 2. GitHub shows you what is inside it, which is a wall of text. That is what it should
@@ -128,7 +129,7 @@ match this, email me and say what you can see.
 
 **Email it to support@yantyan.com.** That is the whole of it.
 
-**Or, if you already use GitHub**, open an issue here and drag the file in, or fork this
+**If you already use GitHub**, open an issue here and drag the file in, or fork this
 repository and open a pull request. If GitHub refuses the file, add `.txt` to the end of
 its name.
 
@@ -137,9 +138,9 @@ None of these is better than the others. Use whichever you would use anyway.
 ## Do the screens you use
 
 **A part-finished file is not a failed one.** If you count rows and read charts and have
-never opened the Ravelry part, do the counter and the pattern screens and leave the rest.
-What you send is kept either way, and the next person who knits in your language carries
-on from where you stopped instead of starting at English.
+never opened the Ravelry part, do the counter and the pattern screens and leave the
+rest. What you send is kept either way, and the next person who knits in your language
+carries on from where you stopped instead of starting at English.
 
 A language appears in the app once it is complete, so it might be you who finishes it or
 it might be somebody else. Nothing you do is wasted, and nothing is sitting on your
@@ -152,16 +153,16 @@ finished is the only kind I cannot spot later.
 ## Four rules
 
 **1. Where a word means a person, pick the wording that does not choose a gender, even
-where it comes out longer.** Not the grammar your language puts on objects, which is
-its own affair and none of mine. This is the knitter, and anybody the knitter is talking to. "Tell
-another knitter" should be "send it to somebody", not "send it to a female friend", which
-quietly leaves out half the people reading it. Same for anything describing the knitter:
-never the feminine form, never the masculine one. Longer and neutral beats shorter and
-assuming.
+where it comes out longer.** Not the grammar your language puts on objects, which is its
+own affair and none of mine. This is the knitter, and anybody the knitter is talking to.
+"Tell another knitter" should be "send it to somebody", not "send it to a female
+friend", which quietly leaves out half the people reading it. Same for anything
+describing the knitter: never the feminine form, never the masculine one. Longer and
+neutral beats shorter and assuming.
 
 **2. Anything like `%1$s` or `%1$d` is code.** A number or a name gets dropped in there
-when the app runs. Move it about the sentence as your word order needs. Never remove one,
-never add one, never change the letter on the end. Poedit warns you if you do.
+when the app runs. Move it about the sentence as your word order needs. Never remove
+one, never add one, never change the letter on the end. Poedit warns you if you do.
 
 **3. Lines marked as going to Ravelry must still end with the word "Yantyan".** The app
 finds its own notes by that ending. The rest of the line is yours.
@@ -172,25 +173,26 @@ Keep "Yantyan" itself as it is, along with project names, pattern names, and the
 status words in quotation marks.
 
 Where a line is an example inside an empty box, such as "Sleeve", **make up your own**
-rather than translating it. It only works if it reads like something you would really
-type. Please do not name a real pattern or a real designer.
+rather than translating it. It only works if it reads like something you would type.
+Please do not name a real pattern or a real designer.
 
 ## The English is the one part that stays put
 
-British English is what every other language is written from, and in an app like this one
-the wording is the product rather than a detail of it, so the English is settled here
-rather than by pull request. If an English line reads
-oddly to you, that is genuinely worth knowing: email me or open an issue and say so,
-rather than a pull request.
+British English is what every other language is written from, and in an app like this
+one the wording is the product rather than a detail of it, so the English is settled
+here rather than by pull request. If an English line reads oddly to you, that is
+genuinely worth knowing: email me or open an issue and say so, rather than a pull
+request.
 
 ## The small print
 
 **Being named is yours to choose.** You get the credit when your language goes live, so
-say how you would like your name written. Or say you would rather not be named, which is
-equally fine and happens often.
+say how you would like your name written. Saying you would rather not be named is
+equally fine, and happens often.
 
 By sending words you are happy for them to be used in Yantyan, which is free today and
 will have a paid option for syncing between devices at some point.
 
-**For anyone technical:** a `.po` is plain text, so work in your own editor if you prefer,
-and `msgfmt --check-format -o /dev/null it.po` is the check that gets run at this end.
+**For anyone technical:** a `.po` is plain text, so work in your own editor if you
+prefer, and `msgfmt --check-format -o /dev/null it.po` is the check that gets run at
+this end.
