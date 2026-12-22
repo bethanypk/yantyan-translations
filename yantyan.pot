@@ -10,7 +10,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Yantyan\n"
-"POT-Creation-Date: 2026-12-12 20:40+0000\n"
+"POT-Creation-Date: 2026-12-22 20:12+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -26,16 +26,6 @@ msgstr ""
 #. Where: Shared
 msgctxt "common_see_pattern_ravelry"
 msgid "See pattern on Ravelry"
-msgstr ""
-
-#. Where: Shared
-msgctxt "common_opens_browser"
-msgid "Opens in your browser"
-msgstr ""
-
-#. Where: Shared
-msgctxt "common_link_ravelry_pattern"
-msgid "Link to a Ravelry pattern"
 msgstr ""
 
 #. Where: Welcome
@@ -328,6 +318,46 @@ msgstr ""
 msgctxt "counter_select_any_notes"
 msgid ""
 "Select any notes to include alongside your row count. Ravelry's notes are public."
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_no_notes"
+msgid "No notes on this project yet. Ravelry's notes are public."
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_add_words"
+msgid "Add words"
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_edit_button"
+msgid "Edit words"
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_edit_title"
+msgid "Your own words"
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_edit_explain"
+msgid "This goes into your Ravelry notes, which are public."
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_adds_this"
+msgid "Yantyan adds this:"
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_words_label"
+msgid "Your words"
+msgstr ""
+
+#. Where: Counter
+msgctxt "counter_send_words_hint"
+msgid "e.g. Chart 17, right sleeve"
 msgstr ""
 
 #. Where: Counter
@@ -1229,6 +1259,13 @@ msgctxt "notes_edit_note_label"
 msgid "Edit note"
 msgstr ""
 
+#. Where: Notes
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "notes_at_row"
+msgid "Row %1$d"
+msgstr ""
+
 #. Where: Reminders
 msgctxt "reminders_row_reminders_title"
 msgid "Row reminders"
@@ -1526,8 +1563,10 @@ msgstr ""
 #. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
 #, c-format
 msgctxt "set_row_rows_repeated_no_end"
-msgid "Rows %1$s to %2$s, repeated until you stop it. %3$s rows each time."
-msgstr ""
+msgid "Rows %1$d to %2$d, repeated until you stop it. 1 row each time."
+msgid_plural "Rows %1$d to %2$d, repeated until you stop it. %3$d rows each time."
+msgstr[0] ""
+msgstr[1] ""
 
 #. Where: Set row and repeats
 msgctxt "set_row_error_to_before_from"
@@ -1613,6 +1652,11 @@ msgid "Optional. Sets Ravelry's progress bar from your row count."
 msgstr ""
 
 #. Where: Set row and repeats
+msgctxt "set_row_optional"
+msgid "Optional."
+msgstr ""
+
+#. Where: Set row and repeats
 #. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
 #, c-format
 msgctxt "set_row_rows_times_all"
@@ -1628,24 +1672,6 @@ msgstr ""
 msgctxt "finish_back_needles_button"
 msgid "Back to the needles"
 msgstr ""
-
-#. Where: Cast off finish screen
-#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
-#, c-format
-msgctxt "finish_rows_start_to_finish"
-msgid "%1$s row, start to finish."
-msgid_plural "%1$s rows, start to finish."
-msgstr[0] ""
-msgstr[1] ""
-
-#. Where: Cast off finish screen
-#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
-#, c-format
-msgctxt "finish_counter_rows"
-msgid "%1$s: %2$s row"
-msgid_plural "%1$s: %2$s rows"
-msgstr[0] ""
-msgstr[1] ""
 
 #. Where: Settings
 msgctxt "settings_ravelry_group"
@@ -1762,6 +1788,59 @@ msgstr ""
 #. Where: Settings
 msgctxt "settings_language_title"
 msgid "Language"
+msgstr ""
+
+#. Where: Settings
+msgctxt "settings_needles_title"
+msgid "Needle sizes"
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_title"
+msgid "Needle sizes"
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_how_named_group"
+msgid "How your needles are named"
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_each_one_shows"
+msgid "Each one shows a 3.25 mm needle the way you would read it."
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_metric"
+msgid "Millimetres"
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_us"
+msgid "US sizes"
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_uk"
+msgid "UK sizes"
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_us_gaps"
+msgid ""
+"A few of the smallest and largest needles have no US number. Those show the millimetre on its own."
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_uk_gaps"
+msgid ""
+"The old UK numbers run out at both ends of the range, and the charts disagree where they do. A needle with no number shows the millimetre on its own."
+msgstr ""
+
+#. Where: Needle sizes
+msgctxt "needles_ravelry_same"
+msgid ""
+"Ravelry keeps its own list of needle sizes, so what you send goes across the same way whichever you pick here."
 msgstr ""
 
 #. Where: Settings
@@ -2664,6 +2743,193 @@ msgid ""
 "Connecting to Ravelry works again, if it refused you at the start of December."
 msgstr ""
 
+#. Where: What's new
+msgctxt "whats_new_group_new"
+msgid "New"
+msgstr ""
+
+#. Where: What's new
+msgctxt "whats_new_group_improved"
+msgid "Improved"
+msgstr ""
+
+#. Where: What's new
+msgctxt "whats_new_group_fixed"
+msgid "Fixed"
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_1"
+msgid ""
+"Yantyan works out which way your chart was printed instead of guessing, from which way the guideline lies and which way your counting moves it."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_2"
+msgid ""
+"The two guideline choices show your page with the knitted side shaded, and tapping the one you are already on turns it over. Two dots under each picture say there is another way round and which one you are on."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_3"
+msgid ""
+"A pattern you bring over from your Ravelry library links itself to that pattern, so you don't have to say which one it is a second time."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_4"
+msgid ""
+"You can change or remove the Ravelry pattern on a project. Until now, once one was linked it stayed linked."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_5"
+msgid ""
+"Keep the size you're making, who it's for, your needles and your swatches with the project, instead of on a scrap of paper."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_6"
+msgid ""
+"Log as many swatches as you like and say which one is the project gauge, so the one you settled on is the one that counts."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_7"
+msgid ""
+"Fill in your Ravelry project's size, needles, gauge and who it is for from Yantyan, one tick per box. Nothing crosses until you press Update."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_8"
+msgid ""
+"Read your needles in millimetres, or in US or UK sizes, whichever you were taught. Settings, Needle sizes."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_9"
+msgid "A note remembers which row you were on when you wrote it."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_new_10"
+msgid ""
+"Add your own words to what you send to Ravelry, alongside the notes you tick."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_1"
+msgid ""
+"Both handles are bigger and easier to catch, and the guideline's handle steps around the floating counter instead of hiding underneath it."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_2"
+msgid ""
+"Searching Ravelry for a pattern while casting on, the magnifier appears once you have something to search for."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_3"
+msgid ""
+"A pattern that comes as several files starts with none of them ticked, so one sweater in seven languages is no longer seven ticks to undo."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_4"
+msgid ""
+"Searching Ravelry for a pattern says how: there's an example in the box, a line telling you to press search, and the keyboard's own search key does it too."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_5"
+msgid ""
+"Setting the rows in a whole project no longer mentions Ravelry if you haven't connected it."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_6"
+msgid ""
+"See everything before it goes to Ravelry: the notes you ticked, your own words, and the line Yantyan signs off with."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_7"
+msgid ""
+"Tapping outside a box you have been typing in puts the box away, so you can see your work is kept."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_improved_8"
+msgid ""
+"Sending your details to Ravelry reads them back afterwards and says what landed."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_1"
+msgid ""
+"The handle on the guideline stays off your chart. On a chart printed sideways it used to land partway down the page, on your stitches, and it now sits outside the page at one end of the line."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_2"
+msgid ""
+"Choosing “it stays put” no longer forgets which way round the page is, so the shading is still right when you set the guideline going again."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_3"
+msgid ""
+"The designer's name shows on a project you keep on Ravelry, which it didn't in the last release."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_4"
+msgid ""
+"Going back from a Ravelry search closes the search rather than the whole Cast on screen."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_5"
+msgid ""
+"Casting off works whether or not you keep the project on Ravelry. It was offered only to a knitter who had connected it."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_6"
+msgid "Finding a pattern no longer shows the pattern page through the sheet."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_7"
+msgid ""
+"Counts of one read properly: a repeat of one row says “1 row each time”, not “1 rows”."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_8"
+msgid ""
+"Your needles reach your Ravelry project. Ravelry was accepting them and quietly dropping them."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_9"
+msgid ""
+"Your own shorthand survives the trip to Ravelry. Asterisks round a repeat used to arrive in italics with the asterisks eaten."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_10"
+msgid ""
+"A pattern name you type on a project that came from Ravelry stays typed."
+msgstr ""
+
+#. Where: What's new
+msgctxt "changelog_2026_12_fixed_11"
+msgid ""
+"A panel title no longer breaks a word in half when its buttons will not fit beside it."
+msgstr ""
+
 #. Where: Menus and shared
 msgctxt "common_rows_unit"
 msgid "row"
@@ -3125,11 +3391,6 @@ msgid "On Ravelry as project %1$d"
 msgstr ""
 
 #. Where: Saved data file
-msgctxt "data_file_not_on_ravelry"
-msgid "Made in Yantyan, not on Ravelry"
-msgstr ""
-
-#. Where: Saved data file
 #. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
 #, c-format
 msgctxt "data_file_rows_worked"
@@ -3233,11 +3494,6 @@ msgid "Search Ravelry"
 msgstr ""
 
 #. Where: Pattern search
-msgctxt "pattern_search_keep_my_own"
-msgid "Keep my own name"
-msgstr ""
-
-#. Where: Pattern search
 msgctxt "pattern_search_looking"
 msgid "Searching Ravelry"
 msgstr ""
@@ -3245,6 +3501,16 @@ msgstr ""
 #. Where: Pattern search
 msgctxt "pattern_search_nothing_found"
 msgid "No patterns with that name. Try fewer words."
+msgstr ""
+
+#. Where: Pattern search
+msgctxt "pattern_search_hint"
+msgid "e.g. Cabled yoke jumper"
+msgstr ""
+
+#. Where: Pattern search
+msgctxt "pattern_search_how"
+msgid "Type the name, then press search."
 msgstr ""
 
 #. Where: Where to start
@@ -3349,4 +3615,400 @@ msgstr[1] ""
 #, c-format
 msgctxt "pages_count_hidden"
 msgid "%1$s, %2$d hidden"
+msgid_plural "%1$s, %2$d hidden"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Where: Project details
+msgctxt "details_menu_add"
+msgid "Project details"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_title"
+msgid "Project details"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_ravelry_heading"
+msgid "Ravelry"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_pattern_heading"
+msgid "Pattern"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_pattern_name_label"
+msgid "Pattern name"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_disconnect_pattern"
+msgid "Disconnect this pattern"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_update_ravelry"
+msgid "Update your Ravelry project details"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_update_ravelry_line"
+msgid ""
+"Your size, needles and gauge can go on your Ravelry project. You choose what."
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_title"
+msgid "Update on Ravelry"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_send_where_size"
+msgid "%1$s, into the size box on your project"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_send_where_needles"
+msgid "%1$s, into your needles list"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_send_where_made_for"
+msgid "%1$s, into who it is for"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_nothing_yet"
+msgid "Nothing written yet"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_working_to"
+msgid "The project gauge"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_working_to_why"
+msgid ""
+"Add as many swatches as you like. The one you pick is the gauge that goes to Ravelry."
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_working_to_mark"
+msgid "The project gauge"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_gauge"
+msgid "Gauge"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_send_where_gauge"
+msgid "%1$s, into the gauge on your project"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_no_gauge"
+msgid "Pick a project gauge first"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_gauge_length"
+msgid "Ravelry takes a gauge over 10 cm, 5 cm, 2.5 cm, 4 in, 2 in or 1 in"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_unchecked"
+msgid "Sent. Ravelry did not say what it has now."
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_send_not_kept"
+msgid "Ravelry did not keep your %1$s."
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_not_kept_several"
+msgid "Ravelry did not keep everything you ticked."
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_replaces"
+msgid "Anything you tick replaces what Ravelry already has for this project."
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_send_button"
+msgid "Update"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_size_label"
+msgid "Size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_size_hint"
+msgid "e.g. Medium"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_size_note_hint"
+msgid "e.g. 96 cm chest"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_note_label"
+msgid "Note"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_needles_heading"
+msgid "Needles"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_needle_size_label"
+msgid "Needle size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_needle_note_hint"
+msgid "e.g. for the ribbing"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_add_needle"
+msgid "Add a needle size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_remove_needle"
+msgid "Remove this needle size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_needle_size_action"
+msgid "choose a needle size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_choose_size_prompt"
+msgid "Choose a size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatches_heading"
+msgid "Gauges and swatches"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_log_swatch"
+msgid "Log a swatch"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_title"
+msgid "Swatch"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_open_swatch_action"
+msgid "open this swatch"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_stitches_label"
+msgid "Stitches"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_stitches_hint"
+msgid "e.g. 20.5"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_rows_label"
+msgid "Rows"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_rows_hint"
+msgid "e.g. 28"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_over_label"
+msgid "Over"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_choose_length_prompt"
+msgid "Choose a length"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_another_length"
+msgid "Another length"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_length_hint"
+msgid "e.g. 15"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_measured_in"
+msgid "Measured in"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_unit_centimetres"
+msgid "Centimetres"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_unit_inches"
+msgid "Inches"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_swatch_note_hint"
+msgid "e.g. Blocked flat, pinned out"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_remove_swatch"
+msgid "Remove this swatch"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_gauge_help"
+msgid "My swatch doesn't match the pattern"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_gauge_help_why"
+msgid "See what to do next."
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_swatch_reads"
+msgid "%1$s stitch over %2$s"
+msgid_plural "%1$s stitches over %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_length_cm"
+msgid "%1$s cm"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_length_inch"
+msgid "%1$s in"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_needle_row_mm"
+msgid "%1$s mm"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_needle_row_mm_us"
+msgid "%1$s mm, US %2$s"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_needle_row_mm_uk"
+msgid "%1$s mm, UK %2$s"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_showing_every_size"
+msgid "Showing every size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_choose_range"
+msgid "Choose a range"
+msgstr ""
+
+#. Where: Project details
+#. Keep every gap such as %1$s or %1$d exactly as written. You may move it within the sentence. Never remove or add one.
+#, c-format
+msgctxt "details_showing_range"
+msgid "Showing %1$s to %2$s"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_change"
+msgid "Change"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_show_all_sizes"
+msgid "Show all sizes"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_sizes_to_show"
+msgid "Sizes to show"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_smallest_size"
+msgid "Smallest size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_largest_size"
+msgid "Largest size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_show_every_size"
+msgid "Show every size"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_range_everywhere"
+msgid ""
+"These sizes show on every project, not just this one. Choose what works for you."
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_made_for_label"
+msgid "Made for"
+msgstr ""
+
+#. Where: Project details
+msgctxt "details_made_for_hint"
+msgid "e.g. Bracken"
 msgstr ""
